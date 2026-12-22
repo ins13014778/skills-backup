@@ -1,0 +1,7 @@
+interface:
+  display_name: "学习通刷题助手"
+  short_description: "自动完成超星章节测验与整页作业"
+  default_prompt: "使用 $chaoxing-quiz-solver 帮我做完学习通课程的测验与作业"
+
+policy:
+  allow_implicit_invocation: true
